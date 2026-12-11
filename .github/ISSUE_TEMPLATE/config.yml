@@ -1,5 +1,11 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Canary documentation and troubleshooting
+    url: https://github.com/clarkdickens/canary-support#for-people-using-canary
+    about: Find setup, compatibility and troubleshooting steps for Mac and Windows.
+  - name: Deployment and policy for IT administrators
+    url: https://github.com/clarkdickens/canary-support#for-system-administrators
+    about: Find deployment, managed policy, permissions and update guidance.
   - name: Report a security vulnerability privately
     url: https://github.com/clarkdickens/canary-support/security/advisories/new
-    about: Share a security concern directly with the maintainer.
+    about: Share a security vulnerability directly with the maintainer.

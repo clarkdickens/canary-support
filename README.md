@@ -1,17 +1,37 @@
 # Canary Preview support
 
-Canary is a desktop Preview for Mac and Windows. It reviews content locally and helps you decide which sensitivity label to use in Office or Outlook.
+Canary reviews content on your Mac or Windows PC and explains which sensitivity level to consider before you share a document or email. Where Office exposes an eligible label, you can confirm your choice in Canary. Office applies the label and any protection required by your organization.
 
-The Preview is free for individual and organizational evaluation. Windows testing is limited, and you may encounter bugs on either platform.
+[Download the latest Preview][release] · [Release history][releases] · [Privacy][privacy] · [License and Preview Terms][terms]
 
-[Download Canary Preview](https://canarylabels.com/#download) · [Get started](https://canarylabels.com/support) · [Check compatibility](https://canarylabels.com/compatibility) · [License & Preview Terms](https://canarylabels.com/terms)
+## For people using Canary
 
-## Bugs and questions
+| I want to… | Start here |
+| --- | --- |
+| Install Canary and see my first nudge | [Quick start](docs/get-started.md) |
+| Review a document or email and confirm a label | [Review and label your work](docs/review-and-label.md) |
+| Check which Office apps, file types and content Canary can review | [Compatibility and review coverage](docs/compatibility.md) |
+| Fix a missing nudge, Office connection or update | [Troubleshooting](docs/troubleshooting.md) |
 
-[Search existing issues](https://github.com/clarkdickens/canary-support/issues) or [open a bug report or question](https://github.com/clarkdickens/canary-support/issues/new/choose). Include your Canary version, operating system, and the Office app or workflow involved. Issues are public. Describe the problem with made-up text and filenames. Keep real documents, email, screenshots containing personal information, and company policy files on your device.
+## For system administrators
 
-## Security vulnerabilities
+| I want to… | Start here |
+| --- | --- |
+| Package, pilot, update or remove Canary | [Deployment and updates](docs/admin/deploy.md) |
+| Set sensitivity levels, notifications and Purview label mappings | [Managed policy reference](docs/admin/policy.md) |
+| Review permissions, data handling and network access | [Security and privacy for administrators](docs/admin/security-and-privacy.md) |
 
-[Report a vulnerability privately](https://github.com/clarkdickens/canary-support/security/advisories/new). Include the affected version and steps to reproduce with fictional data.
+Canary is in Preview and is free for individual and organizational evaluation. Validate the Office apps, tenant policies and endpoint controls used in your environment before expanding a rollout. Windows testing remains limited. [Enterprise overview][enterprise]
 
-[Privacy](https://canarylabels.com/privacy) · [Release notes](https://canarylabels.com/release-notes)
+## Get help
+
+On a managed device, contact your IT help desk for installation, permissions or organization-managed settings. For product questions or bugs, search existing issues or open a new one. GitHub issues are public. Use fictional examples and omit real documents, emails and organization details. Send suspected security vulnerabilities through GitHub’s private reporting form. [Search issues][issues] · [Open an issue][new-issue] · [Report a vulnerability privately][security]
+
+[release]: https://github.com/clarkdickens/canary-support/releases/latest
+[releases]: https://github.com/clarkdickens/canary-support/releases
+[privacy]: https://canarylabels.com/privacy
+[terms]: https://canarylabels.com/terms
+[enterprise]: https://canarylabels.com/enterprise
+[issues]: https://github.com/clarkdickens/canary-support/issues
+[new-issue]: https://github.com/clarkdickens/canary-support/issues/new/choose
+[security]: https://github.com/clarkdickens/canary-support/security/advisories/new

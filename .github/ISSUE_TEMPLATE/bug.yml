@@ -1,28 +1,56 @@
 name: Report a bug
-description: Tell us about something that did not work as expected.
+description: Report a problem you can describe with fictional examples.
 labels: [bug]
 body:
   - type: markdown
     attributes:
-      value: This issue will be public. Please use fictional examples and omit real documents, emails, screenshots with personal details, and organization names.
+      value: |
+        This issue is public. Use fictional text and filenames. Keep real documents, emails, identifying screenshots and organization policy files out of the report. For a suspected vulnerability, [report it privately](https://github.com/clarkdickens/canary-support/security/advisories/new).
   - type: input
     id: version
     attributes:
       label: Canary version
-      description: Find the version at the bottom of the Canary sidebar.
+      description: Find the version at the bottom of the Canary sidebar. If setup failed, use the release version of the package you downloaded.
     validations:
       required: true
   - type: input
     id: platform
     attributes:
       label: Operating system and version
-      placeholder: e.g. Windows 11 or macOS 15
+      placeholder: e.g. Windows 11 25H2 x64 or macOS 15.7 on Apple silicon
     validations:
       required: true
+  - type: dropdown
+    id: workflow
+    attributes:
+      label: Affected workflow
+      options:
+        - Install, update or remove Canary
+        - Review a saved file or watched folder
+        - Review an open Word, Excel or PowerPoint document
+        - Review an Outlook draft or saved message
+        - Review text manually
+        - Learn, recommend or confirm a label
+        - Receive a nudge or notification
+        - Apply organization-managed settings
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: office
+    attributes:
+      label: Office app and build, if relevant
+      description: For Outlook, include whether you used classic Outlook, new Outlook or the web.
   - type: textarea
     id: behavior
     attributes:
-      label: What happened?
-      description: Include the steps, what you expected and what happened instead. Mention the Office app or file type if relevant.
+      label: Steps, expected result and actual result
+      description: Include the file type and review route if relevant. For install failures, include the package name and any redacted error or exit code.
     validations:
       required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Optional diagnostic report
+      description: Review the report before sharing. Copy only the details you want to post publicly.
+      render: text
