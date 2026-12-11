@@ -4,11 +4,12 @@ labels: [question]
 body:
   - type: markdown
     attributes:
-      value: Questions and replies are public. Use fictional examples and omit personal or company information.
+      value: |
+        Questions and replies are public. Use fictional examples and omit personal or organization information. Start with the [Canary documentation](https://github.com/clarkdickens/canary-support#canary-preview-support), or contact your IT help desk for settings your organization manages.
   - type: textarea
     id: question
     attributes:
       label: What would you like to do?
-      description: Include your platform and Canary version if relevant.
+      description: Tell us what you tried. Include your Canary version, OS and relevant Office app. For a deployment question, include the package type and whether the setting is managed.
     validations:
       required: true

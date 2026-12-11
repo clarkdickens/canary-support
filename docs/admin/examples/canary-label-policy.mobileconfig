@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>PayloadType</key>
+  <string>Configuration</string>
+  <key>PayloadVersion</key>
+  <integer>1</integer>
+  <key>PayloadIdentifier</key>
+  <string>com.clarkdickens.canary.example-label-policy</string>
+  <key>PayloadUUID</key>
+  <string>6C540E97-F0F0-4D4D-92E9-DBF50F910133</string>
+  <key>PayloadDisplayName</key>
+  <string>Canary example sensitivity levels</string>
+  <key>PayloadScope</key>
+  <string>System</string>
+  <key>PayloadContent</key>
+  <array>
+    <dict>
+      <key>PayloadType</key>
+      <string>com.apple.ManagedClient.preferences</string>
+      <key>PayloadVersion</key>
+      <integer>1</integer>
+      <key>PayloadIdentifier</key>
+      <string>com.clarkdickens.canary.example-label-policy.preferences</string>
+      <key>PayloadUUID</key>
+      <string>643CF0BD-24FB-4EC5-AC7B-B5BA6C3AE313</string>
+      <key>PayloadContent</key>
+      <dict>
+        <key>com.clarkdickens.canary</key>
+        <dict>
+          <key>Forced</key>
+          <array>
+            <dict>
+              <key>mcx_preference_settings</key>
+              <dict>
+                <key>PolicyJSON</key>
+                <string>{
+  "labels": [
+    {"name": "Normal", "minScore": 0, "action": "off"},
+    {"name": "Sensitive", "minScore": 55, "action": "hint", "durationSeconds": 6},
+    {"name": "Very Sensitive", "minScore": 80, "action": "hint", "durationSeconds": 6, "notifyLocked": true}
+  ]
+}</string>
+              </dict>
+            </dict>
+          </array>
+        </dict>
+      </dict>
+    </dict>
+  </array>
+</dict>
+</plist>
