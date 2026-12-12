@@ -2,7 +2,7 @@
 
 Canary reviews content on your Mac or Windows PC and explains which sensitivity level to consider before you share a document or email. Where Office exposes an eligible label, you can confirm your choice in Canary. Office applies the label and any protection required by your organization.
 
-[Download the latest Preview][release] · [Release history][releases] · [Privacy][privacy] · [License and Preview Terms][terms]
+[Download the latest Preview][release] · [Release history][releases] · [Privacy][privacy] · [Software License Agreement][terms]
 
 ## For people using Canary
 
@@ -21,7 +21,15 @@ Canary reviews content on your Mac or Windows PC and explains which sensitivity 
 | Set sensitivity levels, notifications and Purview label mappings | [Managed policy reference](docs/admin/policy.md) |
 | Review permissions, data handling and network access | [Security and privacy for administrators](docs/admin/security-and-privacy.md) |
 
-Canary is in Preview and is free for individual and organizational evaluation. Validate the Office apps, tenant policies and endpoint controls used in your environment before expanding a rollout. Windows testing remains limited. [Enterprise overview][enterprise]
+Canary is in Preview and is free for individual use. Organization-led deployments, including managed pilots, require an Enterprise Order. Validate the Office apps, tenant policies and endpoint controls used in your environment before expanding a rollout. Windows testing remains limited. [Enterprise overview][enterprise]
+
+## Licensing and enterprise orders
+
+- [Canary Software License Agreement, version 3.0][terms]
+- [Enterprise Order Form](docs/admin/Enterprise-Order-Form.md) for managed evaluations and paid licenses
+- [Enterprise Licensing Privacy Notice](docs/admin/Enterprise-Licensing-Privacy-Notice.md)
+
+Contact hello@clarkdickens.com for a managed evaluation or a paid order. Clark Dickens LLC is the licensor. The standard license is self-service.
 
 ## Get help
 
@@ -30,7 +38,7 @@ On a managed device, contact your IT help desk for installation, permissions or 
 [release]: https://github.com/clarkdickens/canary-support/releases/latest
 [releases]: https://github.com/clarkdickens/canary-support/releases
 [privacy]: https://canarylabels.com/privacy
-[terms]: https://canarylabels.com/terms
+[terms]: Canary-Software-License-Agreement.txt
 [enterprise]: https://canarylabels.com/enterprise
 [issues]: https://github.com/clarkdickens/canary-support/issues
 [new-issue]: https://github.com/clarkdickens/canary-support/issues/new/choose

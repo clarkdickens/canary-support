@@ -1,5 +1,7 @@
 # Deploy, update and remove Canary
 
+For an organization-led pilot or rollout, obtain an Enterprise Order from Clark Dickens LLC before deployment. [Licensing and enterprise orders](../../README.md#licensing-and-enterprise-orders)
+
 [Canary support](../../README.md) · [Managed policy](policy.md) · [Security and privacy](security-and-privacy.md)
 
 Use this guide to distribute the Preview to macOS and Windows x64 users. Pilot with the Office builds, sign-in accounts, labels and endpoint controls that employees will use. Canary runs as an interactive desktop app in the employee’s session. [System requirements and workflow coverage](../compatibility.md)
