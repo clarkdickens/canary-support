@@ -1,5 +1,7 @@
 # Canary Enterprise Order Form
 
+For a standard free pilot, use the [Free Enterprise Evaluation Order](Free-Enterprise-Evaluation-Order.md).
+
 **Licensor** · Clark Dickens LLC, an Ohio limited liability company  
 **Licensor notices and procurement contact** · hello@clarkdickens.com  
 **Licensor business address** · [Business mailing address]  

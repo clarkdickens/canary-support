@@ -26,7 +26,8 @@ Canary is in Preview and is free for individual use. Organization-led deployment
 ## Licensing and enterprise orders
 
 - [Canary Software License Agreement, version 3.0][terms]
-- [Enterprise Order Form](docs/admin/Enterprise-Order-Form.md) for managed evaluations and paid licenses
+- [Free Enterprise Evaluation Order](docs/admin/Free-Enterprise-Evaluation-Order.md) for a 60-day managed pilot
+- [Enterprise Order Form](docs/admin/Enterprise-Order-Form.md) for paid licenses
 - [Enterprise Licensing Privacy Notice](docs/admin/Enterprise-Licensing-Privacy-Notice.md)
 
 Contact hello@clarkdickens.com for a managed evaluation or a paid order. Clark Dickens LLC is the licensor. The standard license is self-service.
