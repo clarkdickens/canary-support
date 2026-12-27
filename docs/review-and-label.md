@@ -25,7 +25,7 @@ A sensitivity level is Canary’s interpretation of the score. An Office sensiti
 2. If Office opens a dialog, complete any justification or protection prompt in Office. If Canary shows **Check in Office**, select it after completing the prompt to check the label on the same item.
 3. **Label applied** means Canary read the selected label back from Office. Check the label in Office and save or send using your usual workflow.
 
-If Canary offers only guidance, use the **Sensitivity** menu in Office. Examples include a cloud-only document, a saved email copy or a draft Canary cannot reliably identify for confirmation. An existing label that Canary recognizes as sufficient can clear a recommendation.
+If confirmation is pending, check the current item in Office before trying again. If Canary offers only guidance, use the **Sensitivity** menu in Office. Examples include a cloud-only document, a saved email copy or a draft Canary cannot reliably identify for confirmation. An existing label that Canary recognizes as sufficient can clear a recommendation.
 
 ## Review Outlook messages and attachments
 
@@ -54,4 +54,14 @@ A new Preview installation uses three levels. Your organization or saved persona
 
 In **Settings → Sensitivity levels**, choose **Edit levels…** to edit a personal policy, or **Level settings…** to see the notification controls your organization leaves available. **For all hints** controls the bird’s movement and chirp. **System notification** follows operating system settings and requires notification permission on Mac. Repeated saves at the same level generally stay quiet. A higher enabled level can prompt again.
 
-Canary keeps up to 30 recent items for the current session. Select **Settings → Clear session** or quit Canary to clear them from the app.
+Canary keeps up to 30 recent items for the current session. Select **Settings → Privacy & startup → Clear session** or quit Canary to clear those items and session-only evidence. This leaves any retained history on your device.
+
+## Inspect an assessment
+
+Starting in 26.12.27.1, open **Settings → Advanced**. On Mac, choose **Inspect…** under **Assessment evidence**. On Windows, choose **Inspect history…** under **Canary Intelligence** and use **Refresh** to update the list.
+
+Select a review by time, source and status. Compare the original recommendation with later label actions. A skipped check could not establish whether a match was present. **No score** means Canary could not calculate a score.
+
+**Session only** keeps evidence in memory by default. For encrypted history under your account, choose **Up to 90 days** or **Up to 180 days**. Canary removes the oldest assessments first to stay within 200 entries and 4 MiB. **Delete retained history** removes the archive and keeps your retention choice. To clear it and stop retaining future evidence, switch to **Session only**.
+
+For support, preview a single assessment using **Preview support report…** on Mac or **Preview support file…** on Windows. The JSON omits document text, matched values, names, paths and label IDs. Scores and categories can still be sensitive. Choose **Back to evidence** to leave without saving. Saved files are unencrypted. Canary sends nothing. Keep them out of public issues and delete copies separately.
