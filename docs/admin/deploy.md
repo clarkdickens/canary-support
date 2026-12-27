@@ -6,6 +6,12 @@ For an organization-led pilot or rollout, obtain an Enterprise Order from Clark 
 
 Use this guide to distribute the Preview to macOS and Windows x64 users. Pilot with the Office builds, sign-in accounts, labels and endpoint controls that employees will use. Canary runs as an interactive desktop app in the employee’s session. [System requirements and workflow coverage](../compatibility.md)
 
+## Choose an installer
+
+For managed deployment starting with 26.12.27.1, download the [enterprise deployment kit](https://github.com/clarkdickens/canary-support/releases/download/v26.12.27.1/Canary-Enterprise-Deployment-Kit.zip) and the matching packages from the [same release](https://github.com/clarkdickens/canary-support/releases/tag/v26.12.27.1). Use the machine-wide enterprise MSI or IntuneWin on Windows and the enterprise PKG on Mac. Follow the kit’s detection, startup and removal instructions. Test your own Intune or Jamf assignments in a pilot.
+
+The DMG and per-user Windows MSI instructions below cover individual packages. Keep their installation and removal procedures separate from managed packages. Before removing either edition, check each user’s [assessment retention and exported files](../review-and-label.md#inspect-an-assessment).
+
 ## Verify the download
 
 1. Open the approved version in GitHub Releases. Keep the package and its matching `SHA256SUMS.txt` from the same release with your deployment record.
