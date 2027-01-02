@@ -9,12 +9,15 @@ Canary analyzes content locally and works offline. It requires no Canary sign-in
 | Data | Handling |
 | --- | --- |
 | Saved documents and emails | Canary reads eligible saved files under selected folders and files you explicitly choose for manual review. Folder monitoring is recursive and event-driven. Online-only placeholders stay unhydrated. |
+| Discover | Off by default. When enabled, Discover checks existing supported files in work folders or a separate folder list, including subfolders. It skips online-only files. Results can include file names, paths, modification dates, scores and available labels. Canary keeps this list on the device and sends no inventory to administrators. |
 | Live documents and drafts | With the corresponding setting enabled, Canary reads a bounded surface from the foreground desktop editor. Office still governs access and protection. See [compatibility and review coverage](../compatibility.md) for limits and client differences. |
 | Recent reviews and excerpts | Canary keeps recent reviews in memory. **Clear session** or quitting Canary clears recent reviews and session-only evidence. Nudges keep filenames, subjects and excerpts inside the main Canary window. |
 | Assessment evidence | Session only by default. In 26.12.27.1 and later, users can opt into encrypted local history for up to 90 or 180 days, capped at 200 entries and 4 MiB. Mac uses AES-GCM with a Keychain key. Windows uses current-user DPAPI. Retained evidence survives **Clear session** and quitting. [Inspect and delete evidence](../review-and-label.md#inspect-an-assessment) |
-| Support export | The user can preview one assessment and save an unencrypted JSON file. History and exports exclude document text, matched values, names, paths and label IDs. Categories and scores can be sensitive. Canary does not upload assessments. Delete saved copies separately. |
+| Support export | The user can preview one assessment and save an unencrypted JSON file. Assessment history and its JSON exports exclude document text, matched values, names, paths and label IDs. Categories and scores can be sensitive. Canary does not upload assessments. Delete saved copies separately. |
 | Preferences | Local settings can include watched folders, notification choices, label policy and learned label metadata. Document and email text, excerpts and history stay out of app preferences and logs. |
 | Optional diagnostics | A user starts and stops capture. Reports include fixed event names and relative timings. Canary keeps one report in memory and shares it only when the user copies and sends it. [Capture and review a report](../troubleshooting.md#capture-a-diagnostic-report) |
+
+**Discover retention.** Results are separate from Recent reviews and assessment evidence. Session-only results last until the user quits. The optional 90-day and 180-day settings allow encrypted local retention. Turning off Discover stops scanning. Use **Clear results** in Discover to remove the file list. Use **Delete retained history** in the inspector to remove saved assessment evidence. [Discover privacy details](https://canarylabels.com/privacy/#discover)
 
 On Mac the main Canary app is sandboxed, with read-only user-selected file access and no network entitlement. The bundled Mac Outlook Draft Reader communicates with the app on-device. On both platforms, the optional English language model runs locally. The OS and Office continue to control storage, cloud sync and access to original files.
 
@@ -38,8 +41,8 @@ Confirm these permissions on the managed device during the pilot. If a workflow 
 | Local content review | Runs on the device, including when disconnected. |
 | Version check | By default, Canary fetches `/clarkdickens/canary-support/main/updates/preview.txt` from `raw.githubusercontent.com` once a day while running. **Check now** uses the same feed. The request carries ordinary network metadata such as the source IP, and excludes document content, credentials and the installed version. On Mac, a separately sandboxed update service performs the request. |
 | User-initiated upgrade | Fetches the platform appcast and signed packages from GitHub Releases, which can redirect to GitHub’s asset download hosts. Sparkle on macOS and WinSparkle on Windows verify update signatures. Test access from the deployment network if you allow employees to upgrade. |
-| IT-managed updates | With `OrganizationManagesUpdates` active, Canary skips its version and upgrade requests. Distribute the approved signed package through your device management service. [Manage updates](deploy.md#choose-who-manages-updates) |
+| IT-managed updates | Enterprise packages always use IT-managed updates. Individual installations can use `OrganizationManagesUpdates` to skip version and upgrade requests. Distribute the approved signed package through your device management service. [Manage updates](deploy.md#choose-who-manages-updates) |
 
 Report suspected vulnerabilities privately. Send ordinary deployment issues through your internal help desk or public product support using only fictional examples. [Security reporting](../../SECURITY.md)
 
-[privacy]: https://canarylabels.com/privacy
+[privacy]: https://canarylabels.com/privacy/

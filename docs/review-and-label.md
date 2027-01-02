@@ -6,11 +6,19 @@
 
 Open the nudge or click the bird in the menu bar or notification area. Check the sensitivity level, the 0–100 score and the evidence behind the recommendation. The evidence can point to an identifier, sensitive wording or an attachment that drove the result.
 
+Start with **Summary** for the recommendation. Open **Findings** to see what contributed to it, **Checks** to see which checks ran, and **Coverage** to see what Canary could read. **Scoring** explains the score and **Activity** shows what happened during review.
+
+To practice without using your own files, choose **See how I work** on Overview. Explore 40 fictional reviews and compare how different wording affects a score. The **Detection library** explains the sensitive information types, rules and workplace patterns Canary looks for.
+
 - **0** means Canary found no configured signal in the text it could read. Check the content and audience before sharing. A dash means there is no current score.
 - **Partial review** means Canary could inspect only part of the item, such as the visible slide or some email attachments. Review the remaining content in the original app.
 - **Manual review** means Canary reached a coverage limit or could not read enough of the item, for example because of protection or size. Use the original app to review the item and choose a label.
 
 A sensitivity level is Canary’s interpretation of the score. An Office sensitivity label is the label published by your organization for the document or email. Follow your organization’s sharing and labeling procedures when reviewing the evidence.
+
+## Review a file from Discover
+
+[Set up Discover](get-started.md#review-existing-files-with-discover), then open a result and check **Findings** and **Coverage**. A file may have changed since the scan. Confirm the current contents and label in Office before sharing. If you change a label, save the document and reopen it to verify the saved copy.
 
 ## Learn and assign Office labels
 
@@ -54,7 +62,7 @@ A new Preview installation uses three levels. Your organization or saved persona
 
 In **Settings → Sensitivity levels**, choose **Edit levels…** to edit a personal policy, or **Level settings…** to see the notification controls your organization leaves available. **For all hints** controls the bird’s movement and chirp. **System notification** follows operating system settings and requires notification permission on Mac. Repeated saves at the same level generally stay quiet. A higher enabled level can prompt again.
 
-Canary keeps up to 30 recent items for the current session. Select **Settings → Privacy & startup → Clear session** or quit Canary to clear those items and session-only evidence. This leaves any retained history on your device.
+Canary keeps up to 30 recent items for the current session. Select **Settings → Privacy & startup → Clear session** or quit Canary to clear those items and session-only evidence. This leaves retained history on your device. To remove the separate Discover list, choose **Clear results** in Discover and confirm. This leaves the original files and Recent reviews alone.
 
 ## Inspect an assessment
 

@@ -7,10 +7,10 @@
 | Platform | Requirements |
 | --- | --- |
 | Mac | macOS 13 or later on Apple silicon or Intel. The English context model runs on Apple silicon with macOS 14 or later. Other supported Macs use the rules-based checks. |
-| Windows | Windows 10 or 11 on x64 with .NET Framework 4.8. The bundled English context model uses the Microsoft Visual C++ x64 runtime. Rules-based review continues if the model cannot run. |
+| Windows | Windows 10 or 11 on x64 with .NET Framework 4.8. Starting with 27.01.02.1, the Windows installers and portable ZIP include the Microsoft Visual C++ x64 runtime files for local English analysis. Rules-based review continues if the model cannot run. |
 | Office integration | Desktop Word, Excel and PowerPoint for native document review. New Outlook desktop on both platforms and classic Outlook on Windows for optional draft review. For label actions, Office must expose the applicable **Sensitivity** controls to the signed-in user. |
 
-Office Online and embedded Teams editors can use Canary’s manual text review. Use **Open in desktop app** for the native document workflow. OneDrive and SharePoint foreground review has been exercised on a licensed Mac. Teams direct launch, licensed Windows scenarios and tenant-specific protection should be qualified during your pilot.
+Office Online and embedded Teams editors can use Canary’s manual text review. Use **Open in desktop app** for the native document workflow. For Teams, SharePoint and OneDrive, test opening a file in the desktop app with your organization’s permissions. Check the label in Office after saving and reopening the file. Some protected or cloud-only items require manual review.
 
 ## Open desktop Office documents
 
@@ -21,14 +21,14 @@ Enable **Review open Word, Excel and PowerPoint documents**. Canary checks the d
 | Word | Main body, including edits Office has accepted | Up to 32,768 UTF-16 code units. Review headers, footers, comments, notes and other stories separately or use saved-file review. |
 | Excel | Committed values in the active worksheet | The used range must fit within 64 cells and the text budget. Press Enter to commit a cell edit. Other worksheets require separate review or a saved copy. |
 | PowerPoint | Text frames of top-level shapes on the visible slide | Up to 12 shapes and 32,768 UTF-16 code units. Use saved-file review for other slides and speaker notes. Some cloud decks are ineligible when Office cannot establish protection or download state. |
-| New Outlook for Mac and Windows | Text in the active editable draft body, with the separate draft setting enabled | On Mac, allow **Canary Outlook Draft Reader** in Accessibility. On Windows, the draft body needs focus and the reader depends on the editor exposing its English name. Live Windows client validation is pending. Review attachments separately and apply labels in Outlook. |
+| New Outlook for Mac and Windows | Text in the active editable draft body, with the separate draft setting enabled | On Mac, allow **Canary Outlook Draft Reader** in Accessibility. On Windows, type in the draft body to give it focus. Canary may miss the draft if Outlook does not expose the editor’s English name. If that happens, use **Review text…**. Review attachments separately and apply labels in Outlook. |
 | Classic Outlook for Windows | Body of an eligible separate draft or inline reply or forward, depending on Settings | Up to 32,768 UTF-16 code units. Inline items need an Outlook draft ID. Review attachments separately. In-Canary email confirmation requires an eligible separate compose window. |
 
 Save new Office documents once for dependable review. Never-saved document review is experimental on Windows. On Mac it requires a first save. For Outlook on the web or an unavailable desktop draft, use the [manual or saved-message routes](review-and-label.md#review-outlook-messages-and-attachments).
 
 ## Saved files
 
-Canary reviews new and changed supported files under watched folders. Enable **Review files I open in Word, Excel and PowerPoint** to also review eligible files in a watched folder when opened in a desktop editor. For locally synced files, make the copy available offline before reviewing. Canary leaves online-only placeholders unhydrated.
+Folder monitoring checks new and changed supported files. [Discover](get-started.md#review-existing-files-with-discover) separately checks files already in selected folders and their subfolders. Enable **Review files I open in Word, Excel and PowerPoint** to also review eligible files in a watched folder when opened in a desktop editor. For locally synced files, make the copy available offline before reviewing. Canary leaves online-only placeholders unhydrated.
 
 | Formats | Content Canary can examine |
 | --- | --- |
