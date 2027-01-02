@@ -48,6 +48,16 @@
           "text": "When unsaved review is on, Canary checks the current text again before applying a label. If it can’t verify the text, retry or choose the label directly in Office. With saved-only review, save your edits first."
         }
       ]
+    },
+    {
+      "version": "26.12.28.1",
+      "date": "2026-12-29",
+      "highlights": [
+        {
+          "title": "See how Canary calculated your score on Mac and Windows.",
+          "text": "Open a review to see what Canary found, how many points each finding added and how the total changed. Explore all 16 checks to see what each looks for, or compare the scores for an email and its attachments. Saved reviews show the same breakdown."
+        }
+      ]
     }
   ]
 }
