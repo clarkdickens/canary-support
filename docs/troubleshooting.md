@@ -14,6 +14,14 @@ Start by finding the Canary bird and checking the version in the sidebar. Try **
 | A review appeared but there was no hint | In **Settings → Quiet mode**, check whether nudges are paused. Check the level’s notification under **Sensitivity levels**. A score-only level, a repeated save at the same level or a recognized sufficient Office label can keep the review quiet. If using **System notification**, also check the OS notification settings. Click the bird to check for a pending review. |
 | The score is low, partial or unavailable | Read the evidence and coverage message. For a missing attachment, worksheet, slide or document section, use the saved-file route or inspect it directly. If the result seems wrong for a supported input, recreate the behavior with fictional content. [Coverage and limits](compatibility.md) |
 
+## Discover
+
+| Symptom | What to check |
+| --- | --- |
+| I see new saves but no older files | [Turn on Discover](get-started.md#review-existing-files-with-discover). Check whether it follows your work folders or uses its own list. Resume a paused scan and clear any filters. |
+| A file is missing or only partly reviewed | Open **Activity**. Check the [supported formats and limits](compatibility.md#saved-files). Discover skips online-only files. If permitted, make a local copy available in a selected folder. |
+| I turned Discover off but still see results | Turning it off stops scanning. To remove existing entries, choose **Clear results** in Discover and confirm. Clearing results leaves your files and Recent reviews alone. |
+
 ## Office labels
 
 | Symptom | What to check |
@@ -27,6 +35,7 @@ Start by finding the Canary bird and checking the version in the sidebar. Try **
 
 | Symptom | What to check |
 | --- | --- |
+| English analysis is unavailable on Windows | Check your version. Starting with 27.01.02.1, the MSI and portable ZIP include the required runtime files. For the ZIP, extract the entire archive together. For managed installations, ask IT to verify the installed package. |
 | The installer was blocked | Verify you downloaded the correct package from the GitHub release and check the publisher or checksum. If OS trust or endpoint controls block installation, share the version and verification result with IT. [Package verification](admin/deploy.md#verify-the-download) |
 | **Check now** is missing | If **Your organization manages Canary updates** appears, IT supplies updates. Ask your help desk which release is approved. |
 | **Check now** fails | Check whether your network can reach GitHub. Try again or use the signed installer from the release page if your device allows self-service installations. |
@@ -45,7 +54,7 @@ If Canary cannot open, report the package name, version and exact on-screen erro
 
 ## Get help
 
-For a managed deployment, start with your IT help desk. For public product support, include the Canary version, operating system and version, Office app and build if relevant, steps to reproduce, expected and actual behavior. Explain which review route you used, such as a watched folder, desktop Office, or manual review.
+For a managed deployment, start with your IT help desk. For public product support, include the Canary version, operating system and version, Office app and build if relevant, steps to reproduce, expected and actual behavior. Explain which review route you used, such as Discover, a watched folder, desktop Office or manual review.
 
 [Search known issues][issues] · [Open a bug report or question][new-issue] · [Report a security vulnerability privately](../SECURITY.md)
 

@@ -4,15 +4,15 @@
 
 ## Install and open Canary
 
-If your organization provides Canary, use the version from your IT help desk or company app portal. For a self-service installation, choose the signed download for your computer. [Latest Canary Preview][release]
+If your organization provides Canary, use the version from your IT help desk or company app portal. For a self-service installation, choose the signed download for your computer. [Choose a download](https://canarylabels.com/download/) · [Release notes][release]
 
 | Computer | Install |
 | --- | --- |
-| Mac, macOS 13 or later, Apple silicon or Intel | Extract `Canary-macOS.zip`, move **Canary** to **Applications**, and open it there. |
+| Mac, macOS 13 or later, Apple silicon or Intel | Open `Canary-macOS.dmg` and drag **Canary** to **Applications**. If you chose the ZIP, extract it first and move the app there. Open Canary from Applications. |
 | Windows 10 or 11, x64, .NET Framework 4.8 | Run `Canary-Windows-x64.msi`. Select **Open Canary** when setup finishes or open **Canary** from Start. The MSI installs for your Windows user. |
 | Windows portable, same requirements | Extract all files from `Canary-Windows-x64.zip` into one folder and run `Canary.exe` from that folder. |
 
-Canary appears in the Mac menu bar or the Windows notification area next to the clock. On Windows, check the arrow that shows hidden icons. From Canary you can select **Open Windows taskbar settings** to make the bird easier to find.
+On first launch, review the software license. Canary appears in the Mac menu bar or the Windows notification area next to the clock. On Windows, check the arrow that shows hidden icons. From Canary you can select **Open Windows taskbar settings** to make the bird easier to find.
 
 ## See your first nudge
 
@@ -24,6 +24,7 @@ Canary appears in the Mac menu bar or the Windows notification area next to the 
 
 | What you want reviewed | Setup |
 | --- | --- |
+| Files already on your computer | [Turn on Discover](#review-existing-files-with-discover) to check existing files, including files you haven’t opened recently. |
 | New and changed files in selected folders | Choose local work folders, check the paths, and select **Start watching**. Subfolders are included. Canary listens for changes after you set up the folders. Save a new test file to check the setup. |
 | An open Word, Excel or PowerPoint document | Enable **Review open Word, Excel and PowerPoint documents** in setup or Settings. This option works without selecting a folder. Keep the desktop editor in front and allow Automation for that app on Mac if prompted. |
 | An Office document from Teams, SharePoint or OneDrive | Choose **Open in desktop app** in Microsoft 365, then keep that editor in front. This is a partial review of the Word body, active worksheet or visible slide. Some cloud or protected documents need manual review. |
@@ -31,6 +32,16 @@ Canary appears in the Mac menu bar or the Windows notification area next to the 
 | A piece of text or a saved email | In **Settings → Manual review tools**, select **Review text…** or **Review saved email…**. Both work without watched folders. |
 
 Click the coverage status at the top of Canary to add or remove folders later. For file review, use local folders or downloaded copies of synced files. To try your organization’s labels, see [Learn and assign Office labels](review-and-label.md#learn-and-assign-office-labels).
+
+## Review existing files with Discover
+
+Discover starts off. Try it with a folder containing a few fictional documents.
+
+1. Turn on **Discover** during setup or later. It follows your work folders by default. Choose **Customize folders** to give Discover a separate list without changing live monitoring.
+2. Sort by sensitivity or search for a file name. Filter by file type or label to narrow the list. **Activity** shows skipped files and partial reviews. You can pause and resume the scan.
+3. Open a result to see why it received its score. Check the document in Office, choose a label if needed, and save. Discover doesn’t apply labels in bulk.
+
+Results stay on your computer, separate from **Recent reviews**. Online-only files are skipped. [Troubleshoot Discover](troubleshooting.md#discover) · [Clear results and manage history](https://canarylabels.com/privacy/#discover)
 
 ## Keep Canary available
 
