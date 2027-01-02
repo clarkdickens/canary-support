@@ -2,7 +2,7 @@
 
 Canary reviews content on your Mac or Windows PC and explains which sensitivity level to consider before you share a document or email. Where Office exposes an eligible label, you can confirm your choice in Canary. Office applies the label and any protection required by your organization.
 
-[Download for Windows or Mac](https://canarylabels.com/download/) · [Latest release notes][release] · [Release history][releases] · [Privacy][privacy] · [Software License Agreement][terms]
+[Download for Windows or Mac](https://canarylabels.com/download/) · [Latest release notes][release] · [Release highlights](https://canarylabels.com/release-notes/) · [Release history][releases] · [Privacy][privacy] · [Software License Agreement][terms]
 
 ## For people using Canary
 

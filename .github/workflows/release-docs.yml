@@ -1,0 +1,28 @@
+name: Public release and documentation
+on:
+  push:
+    branches: [main]
+    paths: ['updates/preview.txt', 'updates/releases.json', 'docs/**', 'README.md', 'scripts/check-release.py', '.github/workflows/release-docs.yml']
+  pull_request:
+    paths: ['updates/**', 'docs/**', 'README.md', 'scripts/check-release.py', '.github/workflows/release-docs.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check the feed, installers, release highlights and documentation links
+        env:
+          GH_TOKEN: ${{ github.token }}
+          POINTER_UPDATE: ${{ github.event_name == 'push' && startsWith(github.event.head_commit.message, 'Publish Canary ') }}
+        run: |
+          if [ "$POINTER_UPDATE" = true ]; then
+            python3 scripts/check-release.py --publishing
+          else
+            python3 scripts/check-release.py
+          fi
