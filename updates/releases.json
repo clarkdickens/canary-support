@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "releases": [
+    {
+      "version": "27.01.02.1",
+      "date": "2027-01-02",
+      "highlights": [
+        {
+          "title": "Review files you already have.",
+          "text": "Turn on Discover during setup or later. It starts off. By default, it checks supported files in your watched folders on this device. You can choose different folders for Discover and keep Recent reviews separate."
+        },
+        {
+          "title": "Find a file to review.",
+          "text": "Search by name, filter by file type, sensitivity or label, and open a result to see what contributed to its score. Activity shows files Canary skipped or reviewed only in part."
+        },
+        {
+          "title": "Pause and resume.",
+          "text": "Discover skips online-only files. You decide whether to apply a label and when to save in Office."
+        },
+        {
+          "title": "Windows fixes.",
+          "text": "Canary now includes the Microsoft runtime files needed for English analysis on a clean PC. We also fixed a shutdown error that could occur with a document or draft still open."
+        }
+      ]
+    },
+    {
+      "version": "26.12.30.1",
+      "date": "2026-12-30",
+      "highlights": [
+        {
+          "title": "Explore a review on Mac and Windows.",
+          "text": "Start with Summary for the recommendation. Open Findings, Checks, Coverage, Scoring or Activity to see what contributed to the score and what Canary couldn’t review."
+        },
+        {
+          "title": "Try 40 fictional reviews.",
+          "text": "Choose See how I work on Overview to search the examples, compare wording and see how the on-device MiniLM model can affect a score."
+        },
+        {
+          "title": "Look up a check.",
+          "text": "The Detection library explains 325 sensitive information types, 50 rules, 16 checks and 100 workplace patterns."
+        },
+        {
+          "title": "Preview a support report.",
+          "text": "See exactly what you’ll copy or save. Technical details are off by default. Canary sends nothing automatically."
+        },
+        {
+          "title": "Check your latest edits before labeling.",
+          "text": "When unsaved review is on, Canary checks the current text again before applying a label. If it can’t verify the text, retry or choose the label directly in Office. With saved-only review, save your edits first."
+        }
+      ]
+    }
+  ]
+}
